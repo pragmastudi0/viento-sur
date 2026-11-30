@@ -23,7 +23,7 @@ export const LEGAL = {
    * Mientras sea `true`, las páginas legales se sirven con `noindex` y quedan fuera
    * del sitemap. Pasar a `false` cuando estén completas y revisadas.
    */
-  pendingReview: true,
+  pendingReview: false,
 } as const;
 
 export const LEGAL_PLACEHOLDER = '[A completar por el titular]';
