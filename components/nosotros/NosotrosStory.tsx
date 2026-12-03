@@ -27,10 +27,10 @@ export default function NosotrosStory() {
       </section>
 
       <Reveal className="container-page mt-10 sm:mt-14">
-        <figure className="relative aspect-[3/2] overflow-hidden sm:aspect-[2/1] lg:aspect-[21/9]">
+        <figure className="relative aspect-[16/10] overflow-hidden sm:aspect-[16/9] lg:aspect-[2/1]">
           <Image
-            src="/nosotros/amoladora-chispas.webp"
-            alt="Bernardo trabaja una pieza metálica con una amoladora en el taller; las chispas saltan junto a la ventana."
+            src="/nosotros/impresion-3d.webp"
+            alt="Impresora 3D dando forma, capa por capa, a la pantalla ondulada de una lámpara Viento Sur."
             fill
             priority
             sizes="(min-width: 1280px) 1216px, 100vw"
@@ -40,18 +40,47 @@ export default function NosotrosStory() {
       </Reveal>
 
       <section className="container-page py-16 sm:py-24">
-        <Reveal className="max-w-2xl space-y-5 text-base leading-relaxed text-ink/70 sm:text-lg">
-          <p>
-            Pensamos cada diseño para transformar los espacios a través de la luz, las
-            texturas y la funcionalidad. Cuando el concepto está definido, lo convertimos
-            en diseño digital y luego en prototipo.
-          </p>
-          <p>
-            Finalmente, después de muchos intentos de prueba y error, lo materializamos en
-            nuestro taller para que llegue a tus manos y{' '}
-            <span className="text-ink">brinde la calidez necesaria a tus espacios</span>.
-          </p>
-        </Reveal>
+        <div className="grid items-center gap-x-16 gap-y-8 lg:grid-cols-12">
+          <Reveal className="lg:col-span-6 lg:col-start-1">
+            <p className="max-w-xl text-base leading-relaxed text-ink/70 sm:text-lg">
+              Pensamos cada diseño para transformar los espacios a través de la luz, las
+              texturas y la funcionalidad. Cuando el concepto está definido, lo convertimos
+              en diseño digital y luego en prototipo.
+            </p>
+          </Reveal>
+          <Reveal className="lg:col-span-6 lg:col-start-7" delayMs={120}>
+            <figure className="relative aspect-[5/4] overflow-hidden">
+              <Image
+                src="/nosotros/fabricacion-aro.webp"
+                alt="Bernardo da forma a un aro metálico en el taller, parte de la estructura de una lámpara."
+                fill
+                sizes="(min-width: 1024px) 48vw, (min-width: 640px) 90vw, 100vw"
+                className="object-cover object-center"
+              />
+            </figure>
+          </Reveal>
+        </div>
+
+        <div className="mt-10 grid items-center gap-x-16 gap-y-8 sm:mt-14 lg:grid-cols-12">
+          <Reveal className="order-2 lg:order-1 lg:col-span-7 lg:col-start-1">
+            <figure className="relative aspect-[4/3] overflow-hidden">
+              <Image
+                src="/nosotros/ensamble-lampara.webp"
+                alt="Ensamble final de una lámpara en el taller: la pantalla montada sobre su estructura, entre las herramientas de trabajo."
+                fill
+                sizes="(min-width: 1024px) 56vw, (min-width: 640px) 90vw, 100vw"
+                className="object-cover object-center"
+              />
+            </figure>
+          </Reveal>
+          <Reveal className="order-1 lg:order-2 lg:col-span-5 lg:col-start-8" delayMs={120}>
+            <p className="max-w-md text-base leading-relaxed text-ink/70 sm:text-lg">
+              Finalmente, después de muchos intentos de prueba y error, lo materializamos en
+              nuestro taller para que llegue a tus manos y{' '}
+              <span className="text-ink">brinde la calidez necesaria a tus espacios</span>.
+            </p>
+          </Reveal>
+        </div>
       </section>
 
       {/* ───────────── Bloque 2 — Quién está detrás ───────────── */}
@@ -92,12 +121,12 @@ export default function NosotrosStory() {
 
           {/* Segunda imagen, desplazada para romper la simetría. */}
           <Reveal className="mt-10 sm:mt-14 lg:mt-16">
-            <figure className="relative aspect-[4/5] w-full overflow-hidden sm:ml-auto sm:aspect-[3/4] sm:max-w-sm lg:max-w-md">
+            <figure className="relative aspect-[4/5] w-full overflow-hidden lg:ml-auto lg:aspect-[3/4] lg:max-w-md">
               <Image
                 src="/nosotros/amoladora-ventana.webp"
                 alt="Silueta de Bernardo trabajando una varilla metálica a contraluz de la ventana del taller."
                 fill
-                sizes="(min-width: 1024px) 28rem, (min-width: 640px) 24rem, 100vw"
+                sizes="(min-width: 1024px) 28rem, 100vw"
                 className="object-cover object-[center_30%]"
               />
             </figure>
@@ -122,7 +151,19 @@ export default function NosotrosStory() {
             </p>
           </Reveal>
 
-          <div className="mt-12 grid gap-4 sm:mt-16 sm:grid-cols-2 sm:gap-6">
+          <Reveal className="mt-12 sm:mt-16">
+            <figure className="relative aspect-[16/10] overflow-hidden sm:aspect-[2/1]">
+              <Image
+                src="/nosotros/corte-chispas.webp"
+                alt="Corte de una pieza metálica con amoladora; una lluvia de chispas ilumina el taller a contraluz de la ventana."
+                fill
+                sizes="(min-width: 1280px) 1216px, 100vw"
+                className="object-cover object-center"
+              />
+            </figure>
+          </Reveal>
+
+          <div className="mt-4 grid gap-4 sm:mt-6 sm:grid-cols-2 sm:gap-6">
             <Reveal>
               <figure className="relative aspect-[4/5] overflow-hidden">
                 <Image
