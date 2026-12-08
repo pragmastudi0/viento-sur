@@ -170,7 +170,7 @@ export default function NosotrosStory() {
       {/* ───────────── Bloque 3 — Quién está detrás (su historia) ───────────── */}
       <section aria-labelledby="nosotros-historia" className="border-t border-ink/10">
         <div className="container-page py-16 sm:py-24">
-          <Reveal className="max-w-3xl">
+          <Reveal className="mx-auto max-w-3xl text-center">
             <h2 id="nosotros-historia" className="sr-only">
               La historia de Viento Sur
             </h2>
@@ -186,7 +186,7 @@ export default function NosotrosStory() {
             <PhotoStrip photos={historiaFotos} />
           </div>
 
-          <Reveal className="mt-10 max-w-3xl space-y-4 sm:mt-14 lg:ml-auto">
+          <Reveal className="mx-auto mt-10 max-w-3xl space-y-4 text-center sm:mt-14">
             <p className="text-base leading-relaxed text-ink/75 sm:text-lg">
               Hoy, gran parte del proceso de Viento Sur sucede en el taller: el diseño, la
               impresión, el corte, la soldadura, las pruebas y el ensamble final.
@@ -203,13 +203,13 @@ export default function NosotrosStory() {
 
       {/* ───────────── Cierre ───────────── */}
       <section className="container-page py-16 sm:py-24">
-        <Reveal className="flex flex-col items-start gap-8 sm:flex-row sm:items-end sm:justify-between">
+        <Reveal className="flex flex-col items-center gap-8 text-center">
           <p className="font-display text-2xl font-light leading-snug text-ink sm:text-3xl">
             <span className="block">Diseñadas en Córdoba.</span>
             <span className="block">Impresas en 3D.</span>
             <span className="block">Fabricadas localmente.</span>
           </p>
-          <div className="flex flex-wrap items-center gap-x-5 gap-y-3">
+          <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-3">
             <Link href="/catalogo" data-cta="nosotros_ver_coleccion" className="btn-primary btn-lg">
               Ver la colección
             </Link>
